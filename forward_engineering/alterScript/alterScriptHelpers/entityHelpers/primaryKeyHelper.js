@@ -98,10 +98,10 @@ const wasCompositePkChangedInTransitionFromRegularToComposite = ({ collection })
 };
 
 const getCreateCompositePKDDLProviderConfig = ({ primaryKey, entityName, entity }) => {
-	const pkColumns = _.toPairs(entity.role.properties)
-		.filter(([name, jsonSchema]) =>
-			Boolean(primaryKey.compositePrimaryKey?.find(keyDto => keyDto.keyId === jsonSchema.GUID)),
-		)
+	const columnPairs = _.toPairs(entity.role.properties);
+	const pkColumns = (primaryKey.compositePrimaryKey || [])
+		.map(keyDto => columnPairs.find(([, jsonSchema]) => jsonSchema.GUID === keyDto.keyId))
+		.filter(Boolean)
 		.map(([name, jsonSchema]) => ({
 			name,
 			isActivated: jsonSchema.isActivated,
