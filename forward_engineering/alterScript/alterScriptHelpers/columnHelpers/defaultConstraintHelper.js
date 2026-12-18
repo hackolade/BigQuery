@@ -1,15 +1,15 @@
 const { toPairs } = require('lodash');
 const templates = require('../../../configs/templates');
-const { wrapByBackticks, isCollectionInDeltaModelActivated } = require('../../../helpers/utils');
+const { wrapByBackticks, isCollectionInDeltaModelActivated, getOldColumnName } = require('../../../helpers/utils');
 
 const getUpdatedDefaultColumnValueScript = ({ collection, commonProps }) => {
 	const { assignTemplates, tableName, commentIfDeactivated } = commonProps;
 	const isCollectionActivated = isCollectionInDeltaModelActivated(collection);
 
 	return toPairs(collection.properties)
-		.filter(([_name, jsonSchema]) => {
+		.filter(([name, jsonSchema]) => {
 			const newDefault = jsonSchema.default;
-			const oldName = jsonSchema.compMod.oldField.name;
+			const oldName = getOldColumnName({ name, jsonSchema });
 			const oldDefault = collection.role.properties[oldName]?.default;
 			return newDefault !== undefined && newDefault !== oldDefault;
 		})
@@ -29,9 +29,9 @@ const getDeletedDefaultColumnValueScript = ({ collection, commonProps }) => {
 	const isCollectionActivated = isCollectionInDeltaModelActivated(collection);
 
 	return toPairs(collection.properties)
-		.filter(([_name, jsonSchema]) => {
+		.filter(([name, jsonSchema]) => {
 			const newDefault = jsonSchema.default;
-			const oldName = jsonSchema.compMod.oldField.name;
+			const oldName = getOldColumnName({ name, jsonSchema });
 			const oldDefault = collection.role.properties[oldName]?.default;
 			const hasPrevValue = oldDefault !== undefined;
 			const hasNewValue = newDefault !== undefined;

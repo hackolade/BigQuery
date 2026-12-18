@@ -1,5 +1,10 @@
 const _ = require('lodash');
-const { wrapByBackticks, addParameters, isCollectionInDeltaModelActivated } = require('../../../helpers/utils');
+const {
+	wrapByBackticks,
+	addParameters,
+	isCollectionInDeltaModelActivated,
+	getOldColumnName,
+} = require('../../../helpers/utils');
 const templates = require('../../../configs/templates');
 const { DATA_TYPE_MODE } = require('../../../helpers/constants');
 
@@ -174,8 +179,7 @@ const getModifiedColumnTypeScripts = ({ collection, app, tableData }) => {
 
 	return _.toPairs(collection.properties)
 		.map(([name, newJsonSchema]) => {
-			const { oldField } = newJsonSchema.compMod;
-			const oldJsonSchema = collection.role.properties[oldField.name];
+			const oldJsonSchema = collection.role.properties[getOldColumnName({ name, jsonSchema: newJsonSchema })];
 
 			const typeChangeState = { action: null };
 			setTypeChangeAction(oldJsonSchema, newJsonSchema, typeChangeState);

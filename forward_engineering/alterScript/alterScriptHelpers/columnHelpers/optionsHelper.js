@@ -1,5 +1,10 @@
 const _ = require('lodash');
-const { wrapByBackticks, escapeQuotes, isCollectionInDeltaModelActivated } = require('../../../helpers/utils');
+const {
+	wrapByBackticks,
+	escapeQuotes,
+	isCollectionInDeltaModelActivated,
+	getOldColumnName,
+} = require('../../../helpers/utils');
 const templates = require('../../../configs/templates');
 
 const columnOptions = {
@@ -13,7 +18,7 @@ const getModifiedColumnOptionScripts = ({ collection, app, tableData }) => {
 
 	return _.toPairs(collection.properties)
 		.map(([name, jsonSchema]) => {
-			const oldName = jsonSchema.compMod.oldField.name;
+			const oldName = getOldColumnName({ name, jsonSchema });
 			const optionsToUpdate = [];
 
 			Object.entries(columnOptions).forEach(([customOptionName, columnOptionName]) => {
