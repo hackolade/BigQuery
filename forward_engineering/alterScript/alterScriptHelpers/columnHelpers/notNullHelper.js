@@ -1,5 +1,5 @@
 const { pick, toPairs } = require('lodash');
-const { wrapByBackticks, isCollectionInDeltaModelActivated } = require('../../../helpers/utils');
+const { wrapByBackticks, isCollectionInDeltaModelActivated, getOldColumnName } = require('../../../helpers/utils');
 const templates = require('../../../configs/templates');
 const { DATA_TYPE_MODE } = require('../../../helpers/constants');
 
@@ -9,8 +9,7 @@ const getModifiedColumnNotNullScripts = ({ collection, app, tableData }) => {
 
 	return toPairs(collection.properties)
 		.map(([name, newJsonSchema]) => {
-			const { oldField } = newJsonSchema.compMod;
-			const oldJsonSchema = collection.role.properties[oldField.name];
+			const oldJsonSchema = collection.role.properties[getOldColumnName({ name, jsonSchema: newJsonSchema })];
 			const isNullDrop =
 				newJsonSchema.dataTypeMode === DATA_TYPE_MODE.nullable &&
 				oldJsonSchema.dataTypeMode === DATA_TYPE_MODE.required;

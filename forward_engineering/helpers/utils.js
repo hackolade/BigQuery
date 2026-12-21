@@ -590,6 +590,11 @@ const isViewActivated = (
 	return true;
 };
 
+/**
+ * Studio drops compMod from columns that reference a definition, so their current name is used instead.
+ */
+const getOldColumnName = ({ name, jsonSchema }) => jsonSchema.compMod?.oldField?.name ?? name;
+
 module.exports = {
 	isActivatedPartition,
 	getTablePartitioning,
@@ -610,6 +615,7 @@ module.exports = {
 	isObjectInDeltaModelActivated,
 	isParentContainerActivated,
 	isCollectionInDeltaModelActivated,
+	getOldColumnName,
 	getCollectionRefsDefinitionsMap,
 	getViewColumnSource,
 	isViewColumnSourceActivated,
