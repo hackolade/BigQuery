@@ -89,6 +89,7 @@ making sure that you maintain a proper JSON format.
 				{
 					"propertyName": "Type mode",
 					"propertyKeyword": "dataTypeMode",
+					"enableForReference": true,
 					"shouldValidate": false,
 					"propertyTooltip": "Select from list of options",
 					"propertyType": "select",
@@ -97,6 +98,7 @@ making sure that you maintain a proper JSON format.
 				{
 					"propertyName": "Length",
 					"propertyKeyword": "length",
+					"enableForReference": true,
 					"propertyType": "numeric",
 					"valueType": "number",
 					"minValue": 1,
@@ -320,6 +322,7 @@ making sure that you maintain a proper JSON format.
 				{
 					"propertyName": "Type mode",
 					"propertyKeyword": "dataTypeMode",
+					"enableForReference": true,
 					"shouldValidate": false,
 					"propertyTooltip": "Select from list of options",
 					"propertyType": "select",
@@ -328,6 +331,7 @@ making sure that you maintain a proper JSON format.
 				{
 					"propertyName": "Length",
 					"propertyKeyword": "length",
+					"enableForReference": true,
 					"propertyType": "numeric",
 					"valueType": "number",
 					"minValue": 1,
@@ -474,6 +478,7 @@ making sure that you maintain a proper JSON format.
 				{
 					"propertyName": "Type mode",
 					"propertyKeyword": "dataTypeMode",
+					"enableForReference": true,
 					"shouldValidate": false,
 					"propertyTooltip": "Select from list of options",
 					"propertyType": "select",
@@ -676,6 +681,7 @@ making sure that you maintain a proper JSON format.
 				{
 					"propertyName": "Precision",
 					"propertyKeyword": "precision",
+					"enableForReference": true,
 					"propertyType": "numeric",
 					"valueType": "number",
 					"allowNegative": false,
@@ -684,6 +690,7 @@ making sure that you maintain a proper JSON format.
 				{
 					"propertyName": "Scale",
 					"propertyKeyword": "scale",
+					"enableForReference": true,
 					"propertyType": "numeric",
 					"valueType": "number",
 					"allowNegative": false,
@@ -713,6 +720,7 @@ making sure that you maintain a proper JSON format.
 				{
 					"propertyName": "Type mode",
 					"propertyKeyword": "dataTypeMode",
+					"enableForReference": true,
 					"shouldValidate": false,
 					"propertyTooltip": "Select from list of options",
 					"propertyType": "select",
@@ -915,6 +923,7 @@ making sure that you maintain a proper JSON format.
 				{
 					"propertyName": "Precision",
 					"propertyKeyword": "precision",
+					"enableForReference": true,
 					"propertyType": "numeric",
 					"valueType": "number",
 					"allowNegative": false,
@@ -923,6 +932,7 @@ making sure that you maintain a proper JSON format.
 				{
 					"propertyName": "Scale",
 					"propertyKeyword": "scale",
+					"enableForReference": true,
 					"propertyType": "numeric",
 					"valueType": "number",
 					"allowNegative": false,
@@ -952,6 +962,7 @@ making sure that you maintain a proper JSON format.
 				{
 					"propertyName": "Type mode",
 					"propertyKeyword": "dataTypeMode",
+					"enableForReference": true,
 					"shouldValidate": false,
 					"propertyTooltip": "Select from list of options",
 					"propertyType": "select",
@@ -1175,6 +1186,7 @@ making sure that you maintain a proper JSON format.
 				{
 					"propertyName": "Type mode",
 					"propertyKeyword": "dataTypeMode",
+					"enableForReference": true,
 					"shouldValidate": false,
 					"propertyTooltip": "Select from list of options",
 					"propertyType": "select",
@@ -1250,6 +1262,7 @@ making sure that you maintain a proper JSON format.
 				{
 					"propertyName": "Type mode",
 					"propertyKeyword": "dataTypeMode",
+					"enableForReference": true,
 					"shouldValidate": false,
 					"propertyTooltip": "Select from list of options",
 					"propertyType": "select",
@@ -1462,6 +1475,7 @@ making sure that you maintain a proper JSON format.
 				{
 					"propertyName": "Type mode",
 					"propertyKeyword": "dataTypeMode",
+					"enableForReference": true,
 					"shouldValidate": false,
 					"propertyTooltip": "Select from list of options",
 					"propertyType": "select",
@@ -1677,6 +1691,7 @@ making sure that you maintain a proper JSON format.
 				{
 					"propertyName": "Type mode",
 					"propertyKeyword": "dataTypeMode",
+					"enableForReference": true,
 					"shouldValidate": false,
 					"propertyTooltip": "Select from list of options",
 					"propertyType": "select",
@@ -1826,6 +1841,7 @@ making sure that you maintain a proper JSON format.
 				{
 					"propertyName": "Type mode",
 					"propertyKeyword": "dataTypeMode",
+					"enableForReference": true,
 					"shouldValidate": false,
 					"propertyTooltip": "Select from list of options",
 					"propertyType": "select",
@@ -2041,6 +2057,7 @@ making sure that you maintain a proper JSON format.
 				{
 					"propertyName": "Type mode",
 					"propertyKeyword": "dataTypeMode",
+					"enableForReference": true,
 					"shouldValidate": false,
 					"propertyTooltip": "Select from list of options",
 					"propertyType": "select",
@@ -2255,6 +2272,7 @@ making sure that you maintain a proper JSON format.
 				{
 					"propertyName": "Type mode",
 					"propertyKeyword": "dataTypeMode",
+					"enableForReference": true,
 					"shouldValidate": false,
 					"propertyTooltip": "Select from list of options",
 					"propertyType": "select",
@@ -2317,6 +2335,7 @@ making sure that you maintain a proper JSON format.
 				{
 					"propertyName": "Type mode",
 					"propertyKeyword": "dataTypeMode",
+					"enableForReference": true,
 					"shouldValidate": false,
 					"propertyTooltip": "Select from list of options",
 					"propertyType": "select",
@@ -2338,6 +2357,7 @@ making sure that you maintain a proper JSON format.
 				{
 					"propertyName": "Type mode",
 					"propertyKeyword": "dataTypeMode",
+					"enableForReference": true,
 					"shouldValidate": false,
 					"propertyTooltip": "Select from list of options",
 					"propertyType": "select",
@@ -2465,6 +2485,7 @@ making sure that you maintain a proper JSON format.
 				{
 					"propertyName": "Type mode",
 					"propertyKeyword": "dataTypeMode",
+					"enableForReference": true,
 					"shouldValidate": false,
 					"propertyTooltip": "Select from list of options",
 					"propertyType": "select",
