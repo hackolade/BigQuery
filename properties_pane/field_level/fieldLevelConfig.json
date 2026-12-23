@@ -153,6 +153,14 @@ making sure that you maintain a proper JSON format.
 				},
 				{
 					"propertyName": "Primary key",
+					"propertyNameFull": "Composite Primary Key",
+					"propertyKeyword": "compositePrimaryKey",
+					"enableForReference": true,
+					"propertyType": "checkbox",
+					"hidden": true
+				},
+				{
+					"propertyName": "Primary key",
 					"propertyKeyword": "primaryKey",
 					"enableForReference": true,
 					"propertyType": "checkbox",
@@ -531,6 +539,14 @@ making sure that you maintain a proper JSON format.
 				},
 				{
 					"propertyName": "Primary key",
+					"propertyNameFull": "Composite Primary Key",
+					"propertyKeyword": "compositePrimaryKey",
+					"enableForReference": true,
+					"propertyType": "checkbox",
+					"hidden": true
+				},
+				{
+					"propertyName": "Primary key",
 					"propertyKeyword": "primaryKey",
 					"enableForReference": true,
 					"propertyType": "checkbox",
@@ -773,6 +789,14 @@ making sure that you maintain a proper JSON format.
 				},
 				{
 					"propertyName": "Primary key",
+					"propertyNameFull": "Composite Primary Key",
+					"propertyKeyword": "compositePrimaryKey",
+					"enableForReference": true,
+					"propertyType": "checkbox",
+					"hidden": true
+				},
+				{
+					"propertyName": "Primary key",
 					"propertyKeyword": "primaryKey",
 					"enableForReference": true,
 					"propertyType": "checkbox",
@@ -1012,6 +1036,14 @@ making sure that you maintain a proper JSON format.
 							}
 						]
 					}
+				},
+				{
+					"propertyName": "Primary key",
+					"propertyNameFull": "Composite Primary Key",
+					"propertyKeyword": "compositePrimaryKey",
+					"enableForReference": true,
+					"propertyType": "checkbox",
+					"hidden": true
 				},
 				{
 					"propertyName": "Primary key",
@@ -1315,6 +1347,14 @@ making sure that you maintain a proper JSON format.
 				},
 				{
 					"propertyName": "Primary key",
+					"propertyNameFull": "Composite Primary Key",
+					"propertyKeyword": "compositePrimaryKey",
+					"enableForReference": true,
+					"propertyType": "checkbox",
+					"hidden": true
+				},
+				{
+					"propertyName": "Primary key",
 					"propertyKeyword": "primaryKey",
 					"enableForReference": true,
 					"propertyType": "checkbox",
@@ -1525,6 +1565,14 @@ making sure that you maintain a proper JSON format.
 							}
 						]
 					}
+				},
+				{
+					"propertyName": "Primary key",
+					"propertyNameFull": "Composite Primary Key",
+					"propertyKeyword": "compositePrimaryKey",
+					"enableForReference": true,
+					"propertyType": "checkbox",
+					"hidden": true
 				},
 				{
 					"propertyName": "Primary key",
@@ -1894,6 +1942,14 @@ making sure that you maintain a proper JSON format.
 				},
 				{
 					"propertyName": "Primary key",
+					"propertyNameFull": "Composite Primary Key",
+					"propertyKeyword": "compositePrimaryKey",
+					"enableForReference": true,
+					"propertyType": "checkbox",
+					"hidden": true
+				},
+				{
+					"propertyName": "Primary key",
 					"propertyKeyword": "primaryKey",
 					"enableForReference": true,
 					"propertyType": "checkbox",
@@ -2107,6 +2163,14 @@ making sure that you maintain a proper JSON format.
 							}
 						]
 					}
+				},
+				{
+					"propertyName": "Primary key",
+					"propertyNameFull": "Composite Primary Key",
+					"propertyKeyword": "compositePrimaryKey",
+					"enableForReference": true,
+					"propertyType": "checkbox",
+					"hidden": true
 				},
 				{
 					"propertyName": "Primary key",
